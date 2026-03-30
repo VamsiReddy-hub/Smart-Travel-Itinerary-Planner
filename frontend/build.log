@@ -1,0 +1,70 @@
+[33m❯[39m Building...
+[32m✔[39m Building...
+Application bundle generation failed. [4.270 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCannot create property 'message' on string 'C:\Users\VAMSI REDDY\OneDrive\Desktop\Smart Travel Itinerary Planner\frontend\node_modules\@angular\material\fesm2022\dialog.mjs: Unsupported change detection strategy
+[0m [90m 192 |[31m       exportAs[33m:[31m [[32m"cdkPortalOutlet"[31m]
+ [90m 193 |[31m     }][33m,[31m
+[31m[1m>[22m[1m[31m[90m 194 |[31m     changeDetection[33m:[31m i0[33m.[31m[33mChangeDetectionStrategy[31m[33m.[31m[33mEager[31m[33m,[31m
+ [90m     |[31m                      [31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m
+ [90m 195 |[31m     encapsulation[33m:[31m i0[33m.[31m[33mViewEncapsulation[31m[33m.[31m[33mNone[31m
+ [90m 196 |[31m   })[33m;[31m
+ [90m 197 |[31m }[0m'[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/dashboard/dashboard.component.ts:9:43:
+[37m      9 │ import { MatDialogModule, MatDialog } from [32m'@angular/material/dialog'[37m;
+        ╵                                            [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG1: Property 'router' is private and only accessible within class 'TripDetailsComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:5:71:
+[37m      5 │ ...accent" class="back-btn" (click)="[32mrouter[37m.navigate(['/dashboard'])">
+        ╵                                      [32m~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:18:15:
+[37m      18 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG2: Type '"background"' is not assignable to type 'ThemePalette'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:17:61:
+[37m      17 │ ...tionDuration="500ms" color="primary" [32mbackgroundColor[37m="background">
+         ╵                                         [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:18:15:
+[37m      18 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCannot create property 'message' on string 'C:\Users\VAMSI REDDY\OneDrive\Desktop\Smart Travel Itinerary Planner\frontend\node_modules\@angular\material\fesm2022\tabs.mjs: Unsupported change detection strategy
+[0m [90m 214 |[31m     ngImport[33m:[31m i0[33m,[31m
+ [90m 215 |[31m     template[33m:[31m [32m"<!-- Create a template for the content of the <mat-tab> so that we can grab a reference to this\n    TemplateRef and use it in a Portal to render the tab content in the appropriate place in the\n    tab-group. -->\n<ng-template><ng-content></ng-content></ng-template>\n"[31m[33m,[31m
+[31m[1m>[22m[1m[31m[90m 216 |[31m     changeDetection[33m:[31m i0[33m.[31m[33mChangeDetectionStrategy[31m[33m.[31m[33mEager[31m[33m,[31m
+ [90m     |[31m                      [31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m[31m[1m^[22m[1m[31m
+ [90m 217 |[31m     encapsulation[33m:[31m i0[33m.[31m[33mViewEncapsulation[31m[33m.[31m[33mNone[31m
+ [90m 218 |[31m   })[33m;[31m
+ [90m 219 |[31m }[0m'[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.ts:5:30:
+[37m      5 │ import { MatTabsModule } from [32m'@angular/material/tabs'[37m;
+        ╵                               [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mUndefined function.
+  ╷
+7 │ $light-primary: mat.define-palette(mat.$indigo-palette, 500);
+  │                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+  src\styles.scss 7:17  root stylesheet[0m [1m[35m[plugin angular-sass][0m
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'src/styles.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

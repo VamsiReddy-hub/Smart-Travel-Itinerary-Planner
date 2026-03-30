@@ -1,0 +1,48 @@
+<div class="auth-container">
+  <div class="auth-card-wrapper">
+    <!-- Visual side -->
+    <div class="auth-visual">
+      <h1>Plan your next dream vacation.</h1>
+      <p>Organize trips, manage itineraries, and track your budget seamlessly.</p>
+    </div>
+
+    <!-- Form side -->
+    <mat-card class="auth-card">
+      <mat-card-header>
+        <mat-card-title>Welcome Back</mat-card-title>
+        <mat-card-subtitle>Login to your account</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-content>
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+          
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Email</mat-label>
+            <input matInput type="email" formControlName="email" placeholder="Ex. pat@example.com">
+            <mat-icon matSuffix>email</mat-icon>
+            <mat-error *ngIf="loginForm.get('email')?.hasError('required')">Email is required</mat-error>
+            <mat-error *ngIf="loginForm.get('email')?.hasError('email')">Please enter a valid email</mat-error>
+          </mat-form-field>
+
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Password</mat-label>
+            <input matInput type="password" formControlName="password">
+            <mat-icon matSuffix>lock</mat-icon>
+            <mat-error *ngIf="loginForm.get('password')?.hasError('required')">Password is required</mat-error>
+          </mat-form-field>
+
+          <div class="error-msg" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+          <button mat-raised-button color="primary" type="submit" [disabled]="loginForm.invalid || isLoading" class="auth-submit-btn">
+            {{ isLoading ? 'Logging in...' : 'Login' }}
+          </button>
+          
+        </form>
+
+        <div class="auth-footer">
+          Don't have an account? <a routerLink="/register">Sign up</a>
+        </div>
+      </mat-card-content>
+    </mat-card>
+  </div>
+</div>

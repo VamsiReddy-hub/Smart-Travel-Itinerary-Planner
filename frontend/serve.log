@@ -1,0 +1,231 @@
+[33m❯[39m Building...
+[32m✔[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                 [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                [2m | [22m [36m98.42 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m             [2m | [22m [36m90.20 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                  [2m | [22m  [36m8.31 kB[39m[2m | [22m
+[32mchunk-IHRJAMFM.js[39m  [2m | [22m[2m-[22m                     [2m | [22m  [36m2.28 kB[39m[2m | [22m
+[32mchunk-X3DN3NW7.js[39m  [2m | [22m[2m-[22m                     [2m | [22m[36m215 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m         [2m | [22m[1m199.43 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                 [2m | [22m [1mRaw size[22m
+[32mchunk-PXSD6EEJ.js[39m  [2m | [22m[2mtrip-details-component[22m[2m | [22m [36m22.61 kB[39m[2m | [22m
+[32mchunk-KFDIWOJZ.js[39m  [2m | [22m[2mdashboard-component[22m   [2m | [22m [36m13.64 kB[39m[2m | [22m
+[32mchunk-XKOK5ELB.js[39m  [2m | [22m[2mregister-component[22m    [2m | [22m [36m12.18 kB[39m[2m | [22m
+[32mchunk-GAW6YVYJ.js[39m  [2m | [22m[2mlogin-component[22m       [2m | [22m [36m10.60 kB[39m[2m | [22m
+[32mchunk-XILP4A7A.js[39m  [2m | [22m[2m-[22m                     [2m | [22m  [36m1.98 kB[39m[2m | [22m
+
+Application bundle generation complete. [3.271 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4200[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                 [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                  [2m | [22m [36m8.31 kB[39m[2m | [22m
+[32mchunk-SG3T2ZXQ.js[39m  [2m | [22m[2m-[22m                     [2m | [22m [36m2.28 kB[39m[2m | [22m
+[32mchunk-OSIEK5TV.js[39m  [2m | [22m[2m-[22m                     [2m | [22m [36m1.10 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                 [2m | [22m[1mRaw size[22m
+[32mchunk-75XHF54X.js[39m  [2m | [22m[2mdashboard-component[22m   [2m | [22m[36m34.02 kB[39m[2m | [22m
+[32mchunk-L7E7SGMM.js[39m  [2m | [22m[2mtrip-details-component[22m[2m | [22m[36m22.61 kB[39m[2m | [22m
+[32mchunk-CRPKUZQC.js[39m  [2m | [22m[2mregister-component[22m    [2m | [22m[36m12.18 kB[39m[2m | [22m
+[32mchunk-J3MHIU3K.js[39m  [2m | [22m[2mlogin-component[22m       [2m | [22m[36m10.60 kB[39m[2m | [22m
+[32mchunk-XKTSUIFP.js[39m  [2m | [22m[2m-[22m                     [2m | [22m [36m1.98 kB[39m[2m | [22m
+
+Application bundle generation complete. [1.895 seconds]
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m [36m8.31 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-OXNK3XG3.js[39m  [2m | [22m[2mdashboard-component[22m[2m | [22m[36m35.36 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.502 seconds]
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m [36m8.31 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-GKPEYT3A.js[39m  [2m | [22m[2mdashboard-component[22m[2m | [22m[36m37.38 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.344 seconds]
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.725 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG8001: 'google-map' is not a known element:
+1. If 'google-map' is an Angular component, then verify that it is included in the '@Component.imports' of this component.
+2. If 'google-map' is a Web Component then add 'CUSTOM_ELEMENTS_SCHEMA' to the '@Component.schemas' of this component to suppress this message.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:26:12:
+[37m      26 │             [32m<google-map height="400px" width="100%" [center]="cent[37m...
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG8002: Can't bind to 'center' since it isn't a known property of 'google-map'.
+1. If 'google-map' is an Angular component and it has 'center' input, then verify that it is included in the '@Component.imports' of this component.
+2. If 'google-map' is a Web Component then add 'CUSTOM_ELEMENTS_SCHEMA' to the '@Component.schemas' of this component to suppress this message.
+3. To allow any property add 'NO_ERRORS_SCHEMA' to the '@Component.schemas' of this component.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:26:52:
+[37m      26 │ ...t="400px" width="100%" [32m[center]="center"[37m [zoom]="zoom"></google...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'center' does not exist on type 'TripDetailsComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:26:62:
+[37m      26 │ ..."400px" width="100%" [center]="[32mcenter[37m" [zoom]="zoom"></google-map>
+         ╵                                   [32m~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG8002: Can't bind to 'zoom' since it isn't a known property of 'google-map'.
+1. If 'google-map' is an Angular component and it has 'zoom' input, then verify that it is included in the '@Component.imports' of this component.
+2. If 'google-map' is a Web Component then add 'CUSTOM_ELEMENTS_SCHEMA' to the '@Component.schemas' of this component to suppress this message.
+3. To allow any property add 'NO_ERRORS_SCHEMA' to the '@Component.schemas' of this component.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:26:70:
+[37m      26 │ ..."400px" width="100%" [center]="center" [32m[zoom]="zoom"[37m></google-map>
+         ╵                                           [32m~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'zoom' does not exist on type 'TripDetailsComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:26:78:
+[37m      26 │ ..."400px" width="100%" [center]="center" [zoom]="[32mzoom[37m"></google-map>
+         ╵                                                   [32m~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'addDummyActivity' does not exist on type 'TripDetailsComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:40:63:
+[37m      40 │ ...olor="primary" (click)="[32maddDummyActivity[37m(day.dayNumber, day.dat...
+         ╵                            [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'addDummyActivity' does not exist on type 'TripDetailsComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:72:57:
+[37m      72 │ ...olor="primary" (click)="[32maddDummyActivity[37m(1, trip.startDate)">Ad...
+         ╵                            [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'addDummyExpense' does not exist on type 'TripDetailsComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/trip-details/trip-details.component.html:84:61:
+[37m      84 │ ...button mat-flat-button color="accent" (click)="[32maddDummyExpense[37m()">
+         ╵                                                   [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component TripDetailsComponent.
+
+    src/app/pages/trip-details/trip-details.component.ts:38:15:
+[37m      38 │   templateUrl: [32m'./trip-details.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                 [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                [2m | [22m [36m98.42 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m             [2m | [22m [36m90.20 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                  [2m | [22m  [36m8.31 kB[39m[2m | [22m
+[32mchunk-SG3T2ZXQ.js[39m  [2m | [22m[2m-[22m                     [2m | [22m  [36m2.28 kB[39m[2m | [22m
+[32mchunk-OSIEK5TV.js[39m  [2m | [22m[2m-[22m                     [2m | [22m  [36m1.10 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m         [2m | [22m[1m200.32 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                 [2m | [22m [1mRaw size[22m
+[32mchunk-OKUBLSHY.js[39m  [2m | [22m[2mtrip-details-component[22m[2m | [22m [36m56.92 kB[39m[2m | [22m
+[32mchunk-GKPEYT3A.js[39m  [2m | [22m[2mdashboard-component[22m   [2m | [22m [36m37.38 kB[39m[2m | [22m
+[32mchunk-CRPKUZQC.js[39m  [2m | [22m[2mregister-component[22m    [2m | [22m [36m12.18 kB[39m[2m | [22m
+[32mchunk-J3MHIU3K.js[39m  [2m | [22m[2mlogin-component[22m       [2m | [22m [36m10.60 kB[39m[2m | [22m
+[32mchunk-XKTSUIFP.js[39m  [2m | [22m[2m-[22m                     [2m | [22m  [36m1.98 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.823 seconds]
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                 [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                  [2m | [22m [36m8.31 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                 [2m | [22m[1mRaw size[22m
+[32mchunk-WEIAABHQ.js[39m  [2m | [22m[2mtrip-details-component[22m[2m | [22m[36m66.80 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.626 seconds]
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m [2m | [22m[1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m[2m | [22m[36m98.68 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.311 seconds]
+
+HMR update sent to client(s).
+[2m6:42:25 pm[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@angular/material/snack-bar, @angular/material/tooltip, @angular/material/datepicker, @angular/material/core[32m[39m
+[2m6:42:25 pm[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m6:44:38 pm[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@angular/material/chips, @angular/material/select[32m[39m
+[2m6:44:38 pm[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+
+No output file changes.
+
+Application bundle generation complete. [2.094 seconds]
+
+Page reload sent to client(s).

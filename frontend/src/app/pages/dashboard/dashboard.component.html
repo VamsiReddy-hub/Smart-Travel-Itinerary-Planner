@@ -1,0 +1,65 @@
+<div class="dashboard-header">
+  <div class="title-container">
+    <h1>My Trips</h1>
+    <p>Manage your upcoming and past adventures.</p>
+  </div>
+  <button mat-raised-button color="primary" class="create-btn" (click)="openCreateDialog()" id="create-trip-btn">
+    <mat-icon>add</mat-icon> Create New Trip
+  </button>
+</div>
+
+<!-- Loading Skeleton -->
+<div class="trips-grid" *ngIf="isLoading">
+  <div class="trip-card skeleton-card" *ngFor="let i of [1,2,3]">
+    <div class="skeleton-img"></div>
+    <div class="skeleton-body">
+      <div class="skeleton-line wide"></div>
+      <div class="skeleton-line narrow"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Empty State -->
+<div class="empty-state" *ngIf="!isLoading && trips.length === 0">
+  <div class="empty-illustration">
+    <mat-icon>explore</mat-icon>
+  </div>
+  <h2>No trips planned yet!</h2>
+  <p>Start your journey by creating a new itinerary.</p>
+  <button mat-raised-button color="primary" (click)="openCreateDialog()" id="empty-create-trip-btn">
+    <mat-icon>add</mat-icon> Plan a Trip
+  </button>
+</div>
+
+<!-- Trips Grid -->
+<div class="trips-grid" *ngIf="!isLoading && trips.length > 0">
+  <mat-card class="trip-card" *ngFor="let trip of trips" (click)="openTrip(trip._id)" [id]="'trip-card-' + trip._id">
+    <div class="card-image" [style.backgroundImage]="'url(' + trip.coverImage + ')'">
+      <div class="card-overlay">
+        <h2>{{ trip.title }}</h2>
+        <span class="destination">
+          <mat-icon>location_on</mat-icon> {{ trip.destination }}
+        </span>
+      </div>
+      <button
+        mat-mini-fab
+        color="warn"
+        class="delete-fab"
+        (click)="deleteTrip($event, trip._id)"
+        [id]="'delete-trip-' + trip._id"
+        matTooltip="Delete trip"
+      >
+        <mat-icon>delete</mat-icon>
+      </button>
+    </div>
+    <mat-card-content class="card-details">
+      <div class="dates">
+        <mat-icon>date_range</mat-icon>
+        {{ trip.startDate | date:'MMM d' }} &mdash; {{ trip.endDate | date:'MMM d, y' }}
+      </div>
+      <div class="duration-badge">
+        {{ getDuration(trip.startDate, trip.endDate) }} days
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

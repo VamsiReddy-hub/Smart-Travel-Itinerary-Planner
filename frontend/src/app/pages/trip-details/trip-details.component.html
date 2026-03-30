@@ -1,0 +1,195 @@
+<!-- Loading State -->
+<div class="loading-state" *ngIf="isLoading">
+  <div class="spinner-container">
+    <mat-icon class="spinner-icon">flight_takeoff</mat-icon>
+  </div>
+  <p>Loading your trip...</p>
+</div>
+
+<div class="trip-details-container" *ngIf="!isLoading && trip">
+
+  <!-- Hero Banner -->
+  <div class="trip-hero" [style.backgroundImage]="'url(' + trip.coverImage + ')'">
+    <div class="hero-overlay">
+      <button mat-icon-button class="back-btn" (click)="router.navigate(['/dashboard'])" matTooltip="Back to Dashboard" id="back-to-dashboard-btn">
+        <mat-icon>arrow_back</mat-icon>
+      </button>
+      <div class="hero-content">
+        <h1>{{ trip.title }}</h1>
+        <div class="hero-meta">
+          <span class="meta-chip"><mat-icon>location_on</mat-icon> {{ trip.destination }}</span>
+          <span class="meta-chip"><mat-icon>date_range</mat-icon> {{ trip.startDate | date:'MMM d' }} – {{ trip.endDate | date:'MMM d, y' }}</span>
+          <span class="meta-chip"><mat-icon>schedule</mat-icon> {{ getTripDuration() }} days</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="tabs-container">
+    <mat-tab-group animationDuration="400ms" color="primary">
+
+      <!-- ────── Overview Tab ────── -->
+      <mat-tab>
+        <ng-template mat-tab-label>
+          <mat-icon class="tab-icon">dashboard</mat-icon> Overview
+        </ng-template>
+        <div class="tab-content">
+          <div class="overview-grid">
+            <mat-card class="stat-card">
+              <mat-icon style="color:#4f46e5">event</mat-icon>
+              <div class="stat-value">{{ getTripDuration() }}</div>
+              <div class="stat-label">Days</div>
+            </mat-card>
+            <mat-card class="stat-card">
+              <mat-icon style="color:#059669">list_alt</mat-icon>
+              <div class="stat-value">{{ itineraries.length }}</div>
+              <div class="stat-label">Days Planned</div>
+            </mat-card>
+            <mat-card class="stat-card">
+              <mat-icon style="color:#dc2626">receipt</mat-icon>
+              <div class="stat-value">{{ expenses.length }}</div>
+              <div class="stat-label">Expenses</div>
+            </mat-card>
+            <mat-card class="stat-card">
+              <mat-icon style="color:#d97706">attach_money</mat-icon>
+              <div class="stat-value">{{ totalExpenses | currency:'INR':'symbol-narrow':'1.0-0' }}</div>
+              <div class="stat-label">Total Spent</div>
+            </mat-card>
+          </div>
+
+          <mat-card class="map-card">
+            <mat-card-header>
+              <mat-icon mat-card-avatar style="color:#4f46e5">map</mat-icon>
+              <mat-card-title>Location Overview</mat-card-title>
+              <mat-card-subtitle>{{ trip.destination }}</mat-card-subtitle>
+            </mat-card-header>
+            <mat-card-content>
+              <div id="map" class="interactive-map"></div>
+            </mat-card-content>
+          </mat-card>
+        </div>
+      </mat-tab>
+
+      <!-- ────── Itinerary Tab ────── -->
+      <mat-tab>
+        <ng-template mat-tab-label>
+          <mat-icon class="tab-icon">event_note</mat-icon> Itinerary
+        </ng-template>
+        <div class="tab-content">
+          <div class="section-header">
+            <h2>Day-by-Day Plan</h2>
+            <button mat-raised-button color="primary" (click)="openAddDay()" id="add-day-btn">
+              <mat-icon>add</mat-icon> Add Day
+            </button>
+          </div>
+
+          <!-- Itinerary Loading -->
+          <div class="loading-inline" *ngIf="isItineraryLoading">
+            <mat-icon class="spinner">loop</mat-icon> Loading itinerary...
+          </div>
+
+          <!-- Days -->
+          <div *ngFor="let day of itineraries; let i = index" class="day-card">
+            <div class="day-header">
+              <div class="day-number">Day {{ day.dayNumber }}</div>
+              <div class="day-date">{{ day.date | date:'EEEE, MMMM d' }}</div>
+              <span class="spacer"></span>
+              <button mat-stroked-button color="primary" (click)="openAddActivity(day.dayNumber, day.date)" [id]="'add-activity-day-' + day.dayNumber">
+                <mat-icon>add</mat-icon> Activity
+              </button>
+            </div>
+
+            <!-- Activities Drop Zone -->
+            <div cdkDropList class="activity-list" (cdkDropListDropped)="drop($event, i)">
+              <div class="activity-item" *ngFor="let act of day.activities" cdkDrag>
+                <div class="time-chip" [ngClass]="act.timeSlot.toLowerCase()">
+                  {{ act.timeSlot }}
+                </div>
+                <div class="activity-info">
+                  <div class="activity-title">{{ act.title }}</div>
+                  <div class="activity-location" *ngIf="act.location">
+                    <mat-icon>place</mat-icon>{{ act.location }}
+                  </div>
+                  <div class="activity-notes" *ngIf="act.notes">{{ act.notes }}</div>
+                </div>
+                <mat-icon class="drag-icon" cdkDragHandle matTooltip="Drag to reorder">drag_indicator</mat-icon>
+              </div>
+
+              <div class="empty-day-msg" *ngIf="!day.activities || day.activities.length === 0">
+                <mat-icon>sentiment_neutral</mat-icon>
+                No activities planned yet. Click "Activity" to add one.
+              </div>
+            </div>
+          </div>
+
+          <!-- No itinerary state -->
+          <div class="empty-itinerary" *ngIf="!isItineraryLoading && itineraries.length === 0">
+            <mat-icon>calendar_today</mat-icon>
+            <p>No days planned yet. Click <strong>"Add Day"</strong> to start building your itinerary!</p>
+          </div>
+
+        </div>
+      </mat-tab>
+
+      <!-- ────── Budget Tab ────── -->
+      <mat-tab>
+        <ng-template mat-tab-label>
+          <mat-icon class="tab-icon">account_balance_wallet</mat-icon> Budget
+        </ng-template>
+        <div class="tab-content">
+          <div class="section-header">
+            <div>
+              <h2>Budget Tracker</h2>
+              <p class="section-subtitle">Total: <strong>{{ totalExpenses | currency:'INR':'symbol-narrow' }}</strong></p>
+            </div>
+            <button mat-raised-button color="accent" (click)="openAddExpense()" id="add-expense-btn">
+              <mat-icon>add</mat-icon> Add Expense
+            </button>
+          </div>
+
+          <!-- Category Summary -->
+          <div class="budget-summary" *ngIf="expenses.length > 0">
+            <div class="category-bar" *ngFor="let cat of getExpensesByCategory()">
+              <div class="cat-info">
+                <span class="cat-emoji">{{ categoryIcons[cat.category] }}</span>
+                <span class="cat-name">{{ cat.category }}</span>
+                <span class="cat-percent">{{ getCategoryPercent(cat.total) }}%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" [style.width.%]="getCategoryPercent(cat.total)" [style.background]="categoryColors[cat.category]"></div>
+              </div>
+              <div class="cat-total">{{ cat.total | currency:'INR':'symbol-narrow' }}</div>
+            </div>
+          </div>
+
+          <!-- Expense List -->
+          <mat-card class="expense-list-card" *ngIf="expenses.length > 0">
+            <div class="expense-item" *ngFor="let exp of expenses">
+              <div class="expense-category-dot" [style.background]="categoryColors[exp.category]"></div>
+              <div class="expense-icon-badge">{{ categoryIcons[exp.category] }}</div>
+              <div class="expense-info">
+                <div class="expense-desc">{{ exp.notes || exp.category }}</div>
+                <div class="expense-meta">{{ exp.category }} · {{ exp.date | date:'MMM d, y' }}</div>
+              </div>
+              <div class="expense-amount" [style.color]="categoryColors[exp.category]">
+                {{ exp.amount | currency:exp.currency }}
+              </div>
+              <button mat-icon-button color="warn" (click)="deleteExpense(exp._id)" [id]="'delete-expense-' + exp._id" matTooltip="Remove">
+                <mat-icon>delete_outline</mat-icon>
+              </button>
+            </div>
+          </mat-card>
+
+          <!-- Empty expenses -->
+          <div class="empty-itinerary" *ngIf="!isExpenseLoading && expenses.length === 0">
+            <mat-icon>account_balance_wallet</mat-icon>
+            <p>No expenses logged yet. Click <strong>"Add Expense"</strong> to start tracking your budget.</p>
+          </div>
+
+        </div>
+      </mat-tab>
+
+    </mat-tab-group>
+  </div>
+</div>

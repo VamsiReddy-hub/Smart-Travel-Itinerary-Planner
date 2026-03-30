@@ -1,0 +1,37 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-navbar {
+  box-shadow: var(--shadow-sm);
+  z-index: 10;
+  padding: 0 2rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.5rem;
+  cursor: pointer;
+  letter-spacing: -0.5px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.navbar-actions {
+  .user-name {
+    margin-left: 0.5rem;
+    font-weight: 500;
+  }
+}
+
+main.page-container {
+  flex: 1;
+  background-color: var(--bg-primary);
+}

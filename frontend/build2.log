@@ -1,0 +1,36 @@
+[33m❯[39m Building...
+[32m✔[39m Building...
+[1mInitial chunk files[22m  [2m | [22m[1mNames[22m                 [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-BAJAJDXZ.js[39m    [2m | [22m[2m-[22m                     [2m | [22m[36m223.07 kB[39m[2m | [22m               [36m48.76 kB[39m
+[32mchunk-AM7FV3RL.js[39m    [2m | [22m[2m-[22m                     [2m | [22m[36m200.96 kB[39m[2m | [22m               [36m57.41 kB[39m
+[32mstyles-CORJSYHF.css[39m  [2m | [22m[2mstyles[22m                [2m | [22m[36m100.93 kB[39m[2m | [22m                [36m8.89 kB[39m
+[32mchunk-ICSKMO4R.js[39m    [2m | [22m[2m-[22m                     [2m | [22m [36m52.66 kB[39m[2m | [22m               [36m11.47 kB[39m
+[32mpolyfills-FFHMD2TL.js[39m[2m | [22m[2mpolyfills[22m             [2m | [22m [36m34.52 kB[39m[2m | [22m               [36m11.28 kB[39m
+[32mmain-WP5WO6BS.js[39m     [2m | [22m[2mmain[22m                  [2m | [22m [36m32.46 kB[39m[2m | [22m                [36m8.78 kB[39m
+[32mchunk-QL2M6QKG.js[39m    [2m | [22m[2m-[22m                     [2m | [22m  [36m1.25 kB[39m[2m | [22m              [36m554 bytes[39m
+
+[1m [22m                    [2m | [22m[1mInitial total[22m         [2m | [22m[1m[93m645.86 kB[39m[22m[2m | [22m              [1m147.14 kB[22m
+
+[1mLazy chunk files[22m     [2m | [22m[1mNames[22m                 [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-QC6F3FJX.js[39m    [2m | [22m[2mtrip-details-component[22m[2m | [22m[36m153.34 kB[39m[2m | [22m               [36m33.03 kB[39m
+[32mchunk-YSVF2JQF.js[39m    [2m | [22m[2m-[22m                     [2m | [22m[36m144.94 kB[39m[2m | [22m               [36m26.99 kB[39m
+[32mchunk-WW5KZVUS.js[39m    [2m | [22m[2m-[22m                     [2m | [22m[36m104.34 kB[39m[2m | [22m               [36m18.89 kB[39m
+[32mchunk-N44TYW4V.js[39m    [2m | [22m[2mbrowser[22m               [2m | [22m [36m63.57 kB[39m[2m | [22m               [36m16.87 kB[39m
+[32mchunk-4NDKFKRP.js[39m    [2m | [22m[2mdashboard-component[22m   [2m | [22m [36m18.73 kB[39m[2m | [22m                [36m4.87 kB[39m
+[32mchunk-YJNZYNV5.js[39m    [2m | [22m[2mregister-component[22m    [2m | [22m  [36m6.06 kB[39m[2m | [22m                [36m1.95 kB[39m
+[32mchunk-PWFUDJKV.js[39m    [2m | [22m[2mlogin-component[22m       [2m | [22m  [36m5.41 kB[39m[2m | [22m                [36m1.86 kB[39m
+
+Application bundle generation failed. [7.361 seconds]
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mbundle initial exceeded maximum budget. Budget 512.00 kB was not met by 133.85 kB with a total of 645.86 kB.[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1msrc/app/pages/dashboard/dashboard.component.scss exceeded maximum budget. Budget 2.05 kB was not met by 1.88 kB with a total of 3.92 kB.[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1msrc/app/pages/trip-details/trip-details.component.scss exceeded maximum budget. Budget 2.05 kB was not met by 7.15 kB with a total of 9.20 kB.[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1msrc/app/pages/trip-details/trip-details.component.scss exceeded maximum budget. Budget 4.10 kB was not met by 5.10 kB with a total of 9.20 kB.[0m
+
+[39m[22m

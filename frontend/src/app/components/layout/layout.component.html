@@ -1,0 +1,27 @@
+<div class="app-layout">
+  <mat-toolbar color="primary" class="app-navbar">
+    <div class="navbar-brand" routerLink="/dashboard">
+      <mat-icon>flight_takeoff</mat-icon>
+      <span>SmartTrip</span>
+    </div>
+    
+    <span class="spacer"></span>
+    
+    <div class="navbar-actions" *ngIf="user">
+      <button mat-button [matMenuTriggerFor]="userMenu">
+        <mat-icon>account_circle</mat-icon>
+        <span class="user-name">{{ user.name }}</span>
+      </button>
+      <mat-menu #userMenu="matMenu">
+        <button mat-menu-item (click)="logout()">
+          <mat-icon>exit_to_app</mat-icon>
+          <span>Logout</span>
+        </button>
+      </mat-menu>
+    </div>
+  </mat-toolbar>
+
+  <main class="page-container">
+    <router-outlet></router-outlet>
+  </main>
+</div>

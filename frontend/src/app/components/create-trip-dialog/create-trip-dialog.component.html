@@ -1,0 +1,73 @@
+<div class="dialog-container">
+  <div class="dialog-header">
+    <mat-icon class="header-icon">flight_takeoff</mat-icon>
+    <h2 mat-dialog-title>Plan a New Trip</h2>
+    <button mat-icon-button (click)="onCancel()" class="close-btn">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+
+  <mat-dialog-content>
+    <form [formGroup]="tripForm" id="create-trip-form" (ngSubmit)="onSubmit()">
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Trip Title</mat-label>
+        <input matInput formControlName="title" placeholder="e.g. Paris Summer Escape" id="trip-title-input">
+        <mat-icon matSuffix>title</mat-icon>
+        <mat-error *ngIf="tripForm.get('title')?.hasError('required')">Title is required</mat-error>
+        <mat-error *ngIf="tripForm.get('title')?.hasError('minlength')">At least 3 characters</mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Destination</mat-label>
+        <input matInput formControlName="destination" placeholder="e.g. Paris, France" id="trip-destination-input">
+        <mat-icon matSuffix>location_on</mat-icon>
+        <mat-error *ngIf="tripForm.get('destination')?.hasError('required')">Destination is required</mat-error>
+      </mat-form-field>
+
+      <div class="date-row">
+        <mat-form-field appearance="outline" class="half-width">
+          <mat-label>Start Date</mat-label>
+          <input matInput [matDatepicker]="startPicker" formControlName="startDate" id="trip-start-date" (click)="startPicker.open()">
+          <mat-datepicker-toggle matSuffix [for]="startPicker"></mat-datepicker-toggle>
+          <mat-datepicker #startPicker></mat-datepicker>
+          <mat-error *ngIf="tripForm.get('startDate')?.hasError('required')">Required</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="half-width">
+          <mat-label>End Date</mat-label>
+          <input matInput [matDatepicker]="endPicker" formControlName="endDate" id="trip-end-date" (click)="endPicker.open()">
+          <mat-datepicker-toggle matSuffix [for]="endPicker"></mat-datepicker-toggle>
+          <mat-datepicker #endPicker></mat-datepicker>
+          <mat-error *ngIf="tripForm.get('endDate')?.hasError('required')">Required</mat-error>
+        </mat-form-field>
+      </div>
+
+      <!-- Cover Image Selector -->
+      <div class="cover-selector">
+        <label class="cover-label">Choose a Cover Image</label>
+        <div class="cover-grid">
+          <div
+            class="cover-thumb"
+            *ngFor="let img of coverImages; let i = index"
+            [style.backgroundImage]="'url(' + img + ')'"
+            [class.selected]="selectedCoverIndex === i"
+            (click)="selectCover(i)"
+            [id]="'cover-img-' + i"
+          >
+            <mat-icon *ngIf="selectedCoverIndex === i" class="check-icon">check_circle</mat-icon>
+          </div>
+        </div>
+      </div>
+
+    </form>
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="end">
+    <button mat-button (click)="onCancel()" id="cancel-trip-btn">Cancel</button>
+    <button mat-raised-button color="primary" (click)="onSubmit()" [disabled]="tripForm.invalid" id="create-trip-btn">
+      <mat-icon>add</mat-icon>
+      Create Trip
+    </button>
+  </mat-dialog-actions>
+</div>
